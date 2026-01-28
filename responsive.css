@@ -1,0 +1,111 @@
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  .layanan-section h2 {
+    font-size: 34px;
+  }
+  .layanan-section .subjudul {
+    font-size: var(--font-size-n);
+  }
+  .search-section .container .title {
+    font-size: 42px;
+    line-height: 52px;
+  }
+  .search-section .container .sub-title {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .input-cari .button-secondary {
+    width: 50%;
+    height: 60px;
+    border-radius: 0;
+  }
+  .input-cari .button-primary {
+    width: 98px;
+    height: 60px;
+    border-radius: 0 0 10px 0;
+  }
+  .input-cari .form-control {
+    width: 60px;
+  }
+  .kontak-section .container .card-form {
+    margin-top: 24px;
+  }
+  .kontak-section .container .card-form h2 {
+    font-size: 36px;
+    font-weight: var(--font-weight-semibold);
+    line-height: 52px;
+    color: #00985b;
+    margin-bottom: 21px;
+  }
+  .kontak-section .container .card-form .btn-kontak {
+    width: 100%;
+    height: 52px;
+    font-size: 18px;
+    line-height: 36px;
+    background: var(--green-color);
+    color: var(--white-color);
+    font-weight: var(--font-weight-semibold);
+  }
+  .kontak-section .title {
+    font-size: 42px;
+    line-height: 52px;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 767.98px) {
+  .hero-section .container h1 {
+    line-height: 52px;
+  }
+  .hero-section .container .img-hero {
+    max-width: 75%;
+  }
+  .layanan-section h2 {
+    font-size: 34px;
+  }
+  .layanan-section .subjudul {
+    font-size: var(--font-size-n);
+  }
+  .search-section .container .title {
+    font-size: 42px;
+    line-height: 52px;
+  }
+  .search-section .container .sub-title {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .input-cari .button-secondary {
+    width: 50%;
+    height: 60px;
+    border-radius: 0;
+  }
+  .input-cari .button-primary {
+    width: 98px;
+    height: 60px;
+    border-radius: 0 0 10px 0;
+  }
+  .input-cari .form-control {
+    width: 60px;
+  }
+  .kontak-section .container .card-form {
+    margin-top: 24px;
+  }
+  .kontak-section .container .card-form h2 {
+    font-size: 36px;
+    font-weight: var(--font-weight-semibold);
+    line-height: 52px;
+    color: #00985b;
+    margin-bottom: 21px;
+  }
+  .kontak-section .container .card-form .btn-kontak {
+    width: 100%;
+    height: 52px;
+    font-size: 18px;
+    line-height: 36px;
+    background: var(--green-color);
+    color: var(--white-color);
+    font-weight: var(--font-weight-semibold);
+  }
+  .kontak-section .title {
+    font-size: 42px;
+    line-height: 52px;
+  }
+}
